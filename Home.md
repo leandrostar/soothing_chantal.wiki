@@ -1,1 +1,1 @@
-Welcome to the soothingChantal wiki!
+![soothing chantal art cover](https://farm6.staticflickr.com/5582/15102001878_a3f2cde5d4_o.jpg)
